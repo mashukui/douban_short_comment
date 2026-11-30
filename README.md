@@ -258,7 +258,7 @@ pool_list = [
 
 - **原创作者**：马哥python说
 - **公众号**：老男孩的平凡之路
-<img width="1938" height="364" alt="二维码-公众号放底部v2" src="https://github.com/user-attachments/assets/bb4ad9ba-2230-432d-94ea-15ed236af201" />
+<img width="1146" height="392" alt="公众号二维码" src="https://raw.githubusercontent.com/mashukui/mashukui.github.io/main/images/wechatv4.png" />
 
 ---
 
