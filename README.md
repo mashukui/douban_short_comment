@@ -7,6 +7,23 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
 </p>
 
+## 目录
+
+- [项目简介](#intro)
+- [采集字段](#fields)
+- [快速开始](#quickstart)
+- [采集量：为什么要用「多池」](#pools)
+- [核心原理](#principle)
+- [核心特性](#features)
+- [重要说明](#notes)
+- [项目结构](#structure)
+- [适用场景](#scenarios)
+- [开源协议](#license)
+- [更多采集工具](#more-tools)
+- [联系方式](#contact)
+
+<a id="intro"></a>
+
 ## 📖 项目简介
 
 本项目是一款面向中文开发者的豆瓣电影短评采集源码，基于豆瓣电影短评页面开发。<img width="1440" height="835" alt="image" src="https://github.com/user-attachments/assets/d64f7b95-076c-46e6-bed2-65d1990cd6cb" />
@@ -20,6 +37,8 @@
 - ✅ 支持评论星级转换
 - ✅ 支持IP属地解析
 - ✅ 内置随机延迟，防止频繁请求
+
+<a id="fields"></a>
 
 ## 📊 采集字段（7个核心字段）
 
@@ -35,6 +54,8 @@
 
 采集结果图示：<img width="1365" height="797" alt="image" src="https://github.com/user-attachments/assets/4e6e4c26-b9e5-414a-a254-963e58933462" />
 
+
+<a id="quickstart"></a>
 
 ## 🚀 快速开始
 
@@ -61,6 +82,8 @@ python3 douban_short_comment.py
 ### 演示视频
 源码运行演示视频：[【Python爬虫实战】爬取豆瓣电影短评，以《热烈》为例](https://www.bilibili.com/video/BV1gh4y1v7VH/)
 
+<a id="pools"></a>
+
 ## 📈 采集量：为什么要用「多池」
 
 豆瓣短评接口对**单个筛选条件下**的翻页有硬上限：**最多 20 页 / 400 条**（第 21 页返回 404）。
@@ -80,6 +103,8 @@ python3 douban_short_comment.py
 - 行数不足 400 的两个池，是因为**该池有相当一部分评论与「全部」池重叠，被自动去重丢弃**（好评池与全部池重叠度尤其高）。
 - 相比旧版单池采集，同一部电影的数据量从 **400 条 → 1600 条**。
 - `status=D`（在看）豆瓣返回 403，故未纳入。
+
+<a id="principle"></a>
 
 ## ⚙️ 核心原理
 
@@ -144,6 +169,8 @@ pool_list = [
 ]
 ```
 
+<a id="features"></a>
+
 ## 🔧 核心特性
 
 ### ⏱️ 请求间隔
@@ -164,6 +191,8 @@ pool_list = [
 
 ### 📝 内容清洗
 自动过滤评论内容中的逗号、空格、换行符等，适配CSV格式
+
+<a id="notes"></a>
 
 ## ⚠️ 重要说明
 
@@ -194,6 +223,8 @@ pool_list = [
 4. **星级为空**：`想看`（`status=F`）池没有星级节点，该池的星级会记录为「未知」，属正常现象
 5. **合规使用**：请遵守豆瓣服务条款，本工具仅供学习研究
 
+<a id="structure"></a>
+
 ## 📁 项目结构
 
 ```
@@ -206,6 +237,8 @@ pool_list = [
 └── LICENSE                            # MIT协议
 ```
 
+<a id="scenarios"></a>
+
 ## 🎯 适用场景
 
 - 📝 内容分析：舆情监控、热点追踪
@@ -214,11 +247,15 @@ pool_list = [
 - 📊 商业分析：电影口碑分析、竞品研究
 - 🌐 IP分析：用户地域分布、评论来源分析
 
+<a id="license"></a>
+
 ## 📜 开源协议
 
 本项目采用 [MIT License](LICENSE)，可免费使用于个人和商业项目。
 
 ---
+
+<a id="more-tools"></a>
 
 ## 🔗 更多采集工具
 
@@ -239,8 +276,21 @@ pool_list = [
 
 ---
 
+<a id="contact"></a>
+
 ## 🔗 联系方式
 
 - **原创作者**：马哥python说
 - **公众号**：老男孩的平凡之路
 <img width="1938" height="364" alt="二维码-公众号放底部v2" src="https://github.com/user-attachments/assets/bb4ad9ba-2230-432d-94ea-15ed236af201" />
+
+---
+
+## 赞赏支持
+
+如果这个项目对你有帮助，欢迎 Star 支持，或请作者喝杯咖啡。
+
+| 微信 (WeChat) | 支付宝 (Alipay) |
+|:---:|:---:|
+| <img src="screenshot/skm_wechat.png" alt="微信收款码" width="200"> | <img src="screenshot/skm_alipay.png" alt="支付宝收款码" width="200"> |
+
