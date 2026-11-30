@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.8+-blue.svg" alt="Python 3.8+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
+  <a href="https://github.com/mashukui/douban_short_comment/commits/main"><img src="https://img.shields.io/github/last-commit/mashukui/douban_short_comment?style=flat" alt="Last commit"></a>
 </p>
 
 ## 目录
