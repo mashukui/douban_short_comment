@@ -8,11 +8,24 @@
   <a href="https://github.com/mashukui/douban_short_comment/commits/main"><img src="https://img.shields.io/github/last-commit/mashukui/douban_short_comment?style=flat" alt="Last commit"></a>
 </p>
 
+## 快速跑通
+
+~~~bash
+pip install requests pandas beautifulsoup4
+# 先改脚本里的 movie_id、max_page 和 Cookie
+python douban_short_comment.py
+~~~
+
+默认采集《肖申克的救赎》（id=1292052），运行后生成 [豆瓣短评_1292052_每池20页.csv](豆瓣短评_1292052_每池20页.csv)，包含页码、昵称、星级、时间、IP 属地、有用数和评论内容。
+
+> 第一次使用建议继续看 [完整使用说明](#完整使用说明)；遇到 403 或空数据先换 Cookie，获取方法见下方截图。
+
 ## 目录
 
+- [快速跑通](#快速跑通)
 - [项目简介](#项目简介)
 - [采集字段](#采集字段7个核心字段)
-- [快速开始](#快速开始)
+- [完整使用说明](#完整使用说明)
 - [采集量：为什么要用「多池」](#采集量为什么要用多池)
 - [核心原理](#核心原理)
 - [核心特性](#核心特性)
@@ -29,7 +42,7 @@
 
 源码具有以下特点：
 - 源码简洁，逻辑清晰，易于理解
-- 无需复杂依赖，仅需 requests + pandas
+- 无需复杂依赖，仅需 requests + pandas + beautifulsoup4
 - **多评论池循环采集**，单部电影采集量最高可达单池的 5 倍
 - **跨池自动去重**，多池数据不会重复写入
 - 自动追加写入CSV，断点续传
@@ -52,7 +65,7 @@
 采集结果图示：<img width="1365" height="797" alt="image" src="https://github.com/user-attachments/assets/4e6e4c26-b9e5-414a-a254-963e58933462" />
 
 
-## 快速开始
+## 完整使用说明
 
 ### 环境要求
 
